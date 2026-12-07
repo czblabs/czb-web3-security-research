@@ -1,6 +1,6 @@
 # Research Methodology
 
-CZB Security Lab uses an evidence-first workflow for public Web3 security research.
+CZB uses an evidence-first workflow for public Web3 security research.
 
 ## 1. Intake
 

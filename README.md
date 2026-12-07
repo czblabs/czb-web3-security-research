@@ -1,6 +1,6 @@
 # CZB Web3 Security Research
 
-Public research notes from CZB Security Lab covering Web3 security, wallet-risk analysis, phishing approval patterns, and defensive incident review.
+Public research notes from CZB covering Web3 security, wallet-risk analysis, phishing approval patterns, and defensive incident review.
 
 ## Scope
 
@@ -13,7 +13,7 @@ Public research notes from CZB Security Lab covering Web3 security, wallet-risk 
 ## Canonical Links
 
 - Website: https://czb.com
-- Security Lab: https://czb.com/security-lab.html
+- Security research: https://czb.com/security-lab.html
 - Research Reports: https://czb.com/research-reports.html
 - Editorial Policy: https://czb.com/editorial-policy.html
 
